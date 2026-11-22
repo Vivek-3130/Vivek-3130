@@ -1,77 +1,101 @@
-![MasterHead](https://github.com/Vivek-3130/Icon_-Img/blob/main/img/Screenshot%202024-02-08%20195427.png)
 <h1 align="center">Hi 👋, I'm Vivek Pandey</h1>
-<img align="right" alt="coding" width="300" src="https://miro.medium.com/v2/resize:fit:456/format:webp/0*Kf8Cv4yPJLP8gJ0t.gif" loop>
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=vivek-3130&label=Profile%20views&color=0e75b6&style=flat" alt="vivek-3130" width="120px" /> </p>
+<h3 align="center">Data Analyst | Business Intelligence | SQL & Python Enthusiast</h3>
+
+<img align="right" alt="Data Analytics" width="320" src="https://miro.medium.com/v2/resize:fit:456/format:webp/0*Kf8Cv4yPJLP8gJ0t.gif" />
+
 <p align="left">
+  <img src="https://komarev.com/ghpvc/?username=vivek-3130&label=Profile%20views&color=0e75b6&style=flat-square" alt="Profile Views" />
+  <a href="https://www.linkedin.com/in/vivek-pandey-6a3848153" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin&style=flat-square" alt="LinkedIn" />
+  </a>
   <a href="https://twitter.com/it1s_me_vivek" target="_blank">
-    <img src="https://img.shields.io/badge/Twitter-Follow-Blue?logo=twitter&style=for-the-badge" alt="it1s_me_vivek" />
+    <img src="https://img.shields.io/badge/Twitter-Follow-1DA1F2?logo=twitter&style=flat-square" alt="Twitter" />
   </a>
 </p>
 
-<p align="left"> <a href="https://www.linkedin.com/in/vivek-pandey-6a3848153" target="blank"><img src="https://img.shields.io/badge/LinkedIn-Follow-Blue?logo=linkedin&style=for-the-badge" alt="Vivek Pandey" /></a></p>
+- 📊 **Role Focus:** Transforming raw, complex datasets into actionable business insights, KPI dashboards, and data-driven strategies.
+- 🔭 **Currently Working On:** End-to-end data analytics case studies, ETL workflows, and interactive BI reporting.
+- 🌱 **Currently Learning:** Advanced SQL optimization, **Power BI (DAX)**, **Data Warehousing**, and **Data Engineering pipelines**.
+- 💬 **Ask Me About:** **Python (Pandas, NumPy), SQL (PostgreSQL, MySQL), Exploratory Data Analysis (EDA), Data Cleaning, and Power BI**.
+- 🤝 **Open to:** **Data Analyst**, **Business Analyst**, and **Junior Data Engineer** roles & collaborative analytics projects.
+- 📫 **Reach Me At:** **vivekgzb31@gmail.com**
 
-- 🌱 I’m currently learning **Full Stack Web Development And DSA in C++**.
+<br clear="right"/>
 
-- 💬 Ask me about **Nodejs, Expressjs, C++, DSA**.
+---
 
-- 👩‍💻 I'm looking to collaborate on the things I am currently learning.
-
-
-
-<h3 align="left">Connect with me:</h3>
-<p align="center">
-<a href="https://twitter.com/it1s_me_vivek" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="it1s_me_vivek" width="45" height="40" /></a>
-<a href="https://linkedin.com/in/https://www.linkedin.com/in/vivek-pandey-6a3848153" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/vivek-pandey-6a3848153" width="45" height="40" /></a>
-<a href="https://www.hackerrank.com/vivekgzb31" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="@vivekgzb31" width="45" height="40" /></a>
-<a href="https://auth.geeksforgeeks.org/user/vivekgzb31" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/geeks-for-geeks.svg" alt="vivekgzb31" width="45" height="40" /></a>
-<a href="mailto:vivekgzb31@gmail.com" target="blank"><img align="center" src="https://github.com/Vivek-3130/Icon_-Img/blob/main/img/gmail-color.svg" alt="Gmail" width="45" height="40" /></a>
-<a href="https://github.com/vivek-3130" target="blank"><img align="center" src="https://github.com/Vivek-3130/Icon_-Img/blob/main/img/github-color.svg" alt="Github" width="45" height="40" /></a>
+### 🌐 Connect With Me:
+<p align="left">
+  <a href="https://www.linkedin.com/in/vivek-pandey-6a3848153" target="_blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" width="40" height="40" /></a>&nbsp;&nbsp;
+  <a href="https://twitter.com/it1s_me_vivek" target="_blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="Twitter" width="40" height="40" /></a>&nbsp;&nbsp;
+  <a href="https://www.hackerrank.com/vivekgzb31" target="_blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="HackerRank" width="40" height="40" /></a>&nbsp;&nbsp;
+  <a href="https://auth.geeksforgeeks.org/user/vivekgzb31" target="_blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/geeks-for-geeks.svg" alt="GeeksforGeeks" width="40" height="40" /></a>&nbsp;&nbsp;
+  <a href="mailto:vivekgzb31@gmail.com" target="_blank"><img src="https://img.icons8.com/color/48/000000/gmail-new.png" alt="Gmail" width="40" height="40" /></a>&nbsp;&nbsp;
+  <a href="https://github.com/Vivek-3130" target="_blank"><img src="https://img.icons8.com/fluency/48/000000/github.png" alt="GitHub" width="40" height="40" /></a>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
+---
+
+### 🛠️ Data Analytics, BI & Data Engineering Tech Stack:
+
+#### **Programming & Data Manipulation**
+<p align="left">
+  <a href="https://www.python.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="45" height="45"/></a>&nbsp;&nbsp;
+  <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original-wordmark.svg" alt="Pandas" width="45" height="45"/></a>&nbsp;&nbsp;
+  <a href="https://numpy.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/numpy/numpy-original.svg" alt="NumPy" width="45" height="45"/></a>&nbsp;&nbsp;
+  <a href="https://jupyter.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/jupyter/jupyter-original-wordmark.svg" alt="Jupyter" width="45" height="45"/></a>&nbsp;&nbsp;
+  <a href="https://www.r-project.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/r/r-original.svg" alt="R" width="45" height="45"/></a>
+</p>
+
+#### **Databases & Querying**
+<p align="left">
+  <a href="https://www.postgresql.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="PostgreSQL" width="45" height="45"/></a>&nbsp;&nbsp;
+  <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="MySQL" width="45" height="45"/></a>&nbsp;&nbsp;
+  <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"><img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="MS SQL Server" width="45" height="45"/></a>&nbsp;&nbsp;
+  <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="MongoDB" width="45" height="45"/></a>
+</p>
+
+#### **Business Intelligence & Visualization**
+<p align="left">
+  <a href="https://powerbi.microsoft.com/" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/microsoft_powerbi/microsoft_powerbi-icon.svg" alt="Power BI" width="45" height="45"/></a>&nbsp;&nbsp;
+  <a href="https://www.tableau.com/" target="_blank" rel="noreferrer"><img src="https://cdn.worldvectorlogo.com/logos/tableau-software.svg" alt="Tableau" width="45" height="45"/></a>&nbsp;&nbsp;
+  <a href="https://www.microsoft.com/en-us/microsoft-365/excel" target="_blank" rel="noreferrer"><img src="https://img.icons8.com/color/48/000000/microsoft-excel-2019--v1.png" alt="Microsoft Excel" width="45" height="45"/></a>&nbsp;&nbsp;
+  <a href="https://matplotlib.org/" target="_blank" rel="noreferrer"><img src="https://upload.wikimedia.org/wikipedia/commons/8/84/Matplotlib_icon.svg" alt="Matplotlib" width="45" height="45"/></a>
+</p>
+
+#### **Data Engineering, Cloud & Workflow Tools**
+<p align="left">
+  <a href="https://spark.apache.org/" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/apache_spark/apache_spark-icon.svg" alt="Apache Spark" width="45" height="45"/></a>&nbsp;&nbsp;
+  <a href="https://claude.ai/" target="_blank" rel="noreferrer"><img src="https://img.icons8.com/fluency/48/claude-ai.png" alt="Claude AI" width="45" height="45"/></a>&nbsp;&nbsp;
+  <a href="https://chatgpt.com/" target="_blank" rel="noreferrer"><img src="https://img.icons8.com/color/48/chatgpt.png" alt="ChatGPT" width="45" height="45"/></a>&nbsp;&nbsp;
+  <a href="https://www.snowflake.com/" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/snowflake/snowflake-icon.svg" alt="Snowflake" width="45" height="45"/></a>&nbsp;&nbsp;
+  <a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="45" height="45"/></a>&nbsp;&nbsp;
+  <a href="https://www.docker.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="Docker" width="45" height="45"/></a>
+</p>
+
+---
+
+### 📌 Featured Data Analytics Project
+
+#### 🛍️ [Customer Shopping Behavior Analysis](https://github.com/Vivek-3130/Customer_Shopping_Behavior_Project)
+* **Tech Stack:** Python (Pandas, SQLAlchemy), PostgreSQL, Power BI, Gamma
+* **Summary:** Analyzed **3,900 retail transactions ($233K+ revenue)** to uncover customer spending drivers, product discount dependency, and a **72.4% subscription conversion gap** among repeat buyers.
+* **Deliverables:** [Jupyter Notebook](https://github.com/Vivek-3130/Customer_Shopping_Behavior_Project/blob/main/Customer_Shopping_Behavior_Analysis.ipynb) • [SQL Queries](https://github.com/Vivek-3130/Customer_Shopping_Behavior_Project/blob/main/Customer_Shopping_Data.sql) • [Power BI Dashboard](https://github.com/Vivek-3130/Customer_Shopping_Behavior_Project/blob/main/Project_Power_BI.pbix) • [Dataset](https://github.com/Vivek-3130/Customer_Shopping_Behavior_Project/blob/main/customer_shopping_behavior.csv)
+
+---
+
+### 📈 GitHub Statistics:
 <div align="center">
-    <p align="center">
-      <a href="https://getbootstrap.com" target="_blank" rel="noreferrer" style="margin: 20px; display: inline-block; margin-right: 20px; "><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="45" height="45"/></a>
-      <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer" style="margin: 20px; display: inline-block; margin-right: 20px;"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="45" height="45"/></a>
-      <a href="https://www.chartjs.org" target="_blank" rel="noreferrer" style="margin: 20px; display: inline-block; margin-right: 20px;"><img src="https://www.chartjs.org/media/logo-title.svg" alt="chartjs" width="45" height="45"/></a>
-      <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer" style="margin: 20px; display: inline-block; margin-right: 20px;"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="45" height="45"/></a>
-    </p>
-    <p align="center">
-      <a href="https://git-scm.com/" target="_blank" rel="noreferrer" style="margin: 20px; display: inline-block; margin-right: 20px;"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="45" height="45"/></a>
-      <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer" style="margin: 20px; display: inline-block; margin-right: 20px;"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="45" height="45"/></a>
-      <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer" style="margin: 20px; display: inline-block; margin-right: 20px;"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="45" height="45"/></a>
-      <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer" style="margin: 20px; display: inline-block; margin-right: 20px;"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="45" height="45"/></a>
-    </p>
-    <p align="center">
-      <a href="https://www.mysql.com/" target="_blank" rel="noreferrer" style="margin: 20px; display: inline-block; margin-right: 20px;"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="45" height="45"/></a>
-      <a href="https://nextjs.org/" target="_blank" rel="noreferrer" style="margin: 20px; display: inline-block; margin-right: 20px;"><img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="nextjs" width="45" height="45"/></a>
-      <a href="https://nodejs.org" target="_blank" rel="noreferrer" style="margin: 20px; display: inline-block; margin-right: 20px;"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="45" height="45"/></a>
-      <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer" style="margin: 20px; display: inline-block; margin-right: 20px;"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="45" height="45"/></a>
-    </p>
-    <p align="center">
-      <a href="https://www.postgresql.org" target="_blank" rel="noreferrer" style="margin: 20px; display: inline-block; margin-right: 20px;"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="45" height="45"/></a>
-      <a href="https://www.python.org" target="_blank" rel="noreferrer" style="margin: 20px; display: inline-block; margin-right: 20px;"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="45" height="45"/></a>
-      <a href="https://reactjs.org/" target="_blank" rel="noreferrer" style="margin: 20px; display: inline-block; margin-right: 20px;"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="45" height="45"/></a>
-      <a href="https://sass-lang.com" target="_blank" rel="noreferrer" style="margin: 20px; display: inline-block; margin-right: 20px;"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="sass" width="45" height="45"/></a>
-      <a href="https://spring.io/" target="_blank" rel="noreferrer" style="margin: 20px; display: inline-block; margin-right: 20px;"><img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="spring" width="45" height="45"/></a>
-    </p>
+  <p>
+    <img src="https://github-readme-stats.vercel.app/api/top-langs?username=vivek-3130&show_icons=true&locale=en&layout=compact&theme=tokyonight" alt="Top Languages" width="420px"/>
+  </p>
+  <p>
+    <img src="https://github-readme-stats.vercel.app/api?username=vivek-3130&show_icons=true&locale=en&theme=tokyonight" alt="GitHub Stats" />
+  </p>
+  <p>
+    <img src="https://github-readme-streak-stats.herokuapp.com/?user=vivek-3130&theme=tokyonight" alt="GitHub Streak" />
+  </p>
 </div>
-
-
-  <h3 align="left">Statistics:</h3>
-  <div align="center">
-<p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=vivek-3130&show_icons=true&locale=en&layout=compact" alt="vivek-3130"  width="400px"/></p>
-
-<br>
-
-<p><img align="center" src="https://github-readme-stats.vercel.app/api?username=vivek-3130&show_icons=true&locale=en" alt="vivek-3130" /></p>
-
-<br>
-
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=vivek-3130&" alt="vivek-3130" /></p>
-</div>
-
-<br><br>
 
 
   [![An image of @dankbit's Holopin badges, which is a link to view their full Holopin profile](https://holopin.me/dankbit)](https://holopin.io/@dankbit)
