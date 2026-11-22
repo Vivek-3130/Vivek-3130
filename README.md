@@ -1,3 +1,5 @@
+![MasterHead](https://github.com/Vivek-3130/Icon_-Img/blob/main/img/banner.png)
+
 <h1 align="center">Hi 👋, I'm Vivek Pandey</h1>
 <h3 align="center">Data Analyst | Business Intelligence | SQL & Python Enthusiast</h3>
 
