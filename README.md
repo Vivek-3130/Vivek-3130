@@ -84,6 +84,10 @@
 * **Summary:** Analyzed **3,900 retail transactions ($233K+ revenue)** to uncover customer spending drivers, product discount dependency, and a **72.4% subscription conversion gap** among repeat buyers.
 * **Deliverables:** [Jupyter Notebook](https://github.com/Vivek-3130/Customer_Shopping_Behavior_Project/blob/main/Customer_Shopping_Behavior_Analysis.ipynb) • [SQL Queries](https://github.com/Vivek-3130/Customer_Shopping_Behavior_Project/blob/main/Customer_Shopping_Data.sql) • [Power BI Dashboard](https://github.com/Vivek-3130/Customer_Shopping_Behavior_Project/blob/main/Project_Power_BI.pbix) • [Dataset](https://github.com/Vivek-3130/Customer_Shopping_Behavior_Project/blob/main/customer_shopping_behavior.csv)
 
+#### 🛍️ [Healthcare_Risk_Analysis_Project](https://github.com/Vivek-3130/Healthcare_Risk_Analysis_Project)
+* **Tech Stack:** MySQL , Excel
+* **Summary:** Analyzed **~100,000** hospital encounters across 130 U.S. hospitals in MySQL using CTEs, window functions, and subqueries to identify key drivers of 30-day patient readmissions. Built **patient risk tiers and isolated high-risk diagnoses and care patterns** to help care teams prioritize follow-up resources.
+* **Deliverables:** [SQL Queries](https://github.com/Vivek-3130/Healthcare_Risk_Analysis_Project/blob/main/Patient%20Readmission%20Healthcare.sql)
 ---
 
 ### 📈 GitHub Statistics:
