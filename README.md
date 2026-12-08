@@ -88,6 +88,11 @@
 * **Tech Stack:** MySQL , Excel
 * **Summary:** Analyzed **~100,000** hospital encounters across 130 U.S. hospitals in MySQL using CTEs, window functions, and subqueries to identify key drivers of 30-day patient readmissions. Built **patient risk tiers and isolated high-risk diagnoses and care patterns** to help care teams prioritize follow-up resources.
 * **Deliverables:** [SQL Queries](https://github.com/Vivek-3130/Healthcare_Risk_Analysis_Project/blob/main/Patient%20Readmission%20Healthcare.sql)
+
+#### 🛍️ [Churn_Analysis_And_Customer_Intelligence](https://github.com/Vivek-3130/Churn_Analysis_And_Customer_Intelligence)
+* **Tech Stack:** MySQL , Excel , Python , Pandas , SQLite
+* **Summary:** An end-to-end data analytics and customer intelligence pipeline designed for a subscription-based OTT platform. This project extracts multi-table relational data from SQLite/MySQL databases into Python, performs data cleaning, feature engineering, and exploratory data analysis (EDA), and translates behavioral metrics into actionable retention strategies.
+* **Deliverables:** [Jupyter Notebook](https://github.com/Vivek-3130/Churn_Analysis_And_Customer_Intelligence/blob/main/Churn_Analysis_And_Customer_Intelligence.ipynb) • [SQL Queries](https://github.com/Vivek-3130/Churn_Analysis_And_Customer_Intelligence/blob/main/customer_churn.db) • [Dataset](exported_churn_data.xlsx)
 ---
 
 ### 📈 GitHub Statistics:
