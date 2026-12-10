@@ -93,6 +93,11 @@
 * **Tech Stack:** MySQL , Excel , Python , Pandas , SQLite
 * **Summary:** An end-to-end data analytics and customer intelligence pipeline designed for a subscription-based OTT platform. This project extracts multi-table relational data from SQLite/MySQL databases into Python, performs data cleaning, feature engineering, and exploratory data analysis (EDA), and translates behavioral metrics into actionable retention strategies.
 * **Deliverables:** [Jupyter Notebook](https://github.com/Vivek-3130/Churn_Analysis_And_Customer_Intelligence/blob/main/Churn_Analysis_And_Customer_Intelligence.ipynb) • [SQL Queries](https://github.com/Vivek-3130/Churn_Analysis_And_Customer_Intelligence/blob/main/customer_churn.db) • [Dataset](exported_churn_data.xlsx)
+
+#### 🛍️ [Medical_Appointment_No_Shows_Analysis](https://github.com/Vivek-3130/Medical_Appointment_No_Shows_Analysis)
+* **Tech Stack:** MySQL , Excel , Tableau
+* **Summary:** Missed medical appointments create scheduling inefficiencies, waste clinical capacity, and can delay patient care. This project analyses appointment records to understand which factors are associated with patients not attending their scheduled appointments.The goal is to identify patterns in no-shows, highlight neighbourhoods and appointment characteristics with higher no-show rates, and create a practical patient-level risk tier that can help clinics prioritize reminders and follow-up.
+* **Deliverables:** [Dataset](https://github.com/Vivek-3130/Medical_Appointment_No_Shows_Analysis/blob/main/Medical%20Appointments.csv) • [SQL Queries](https://github.com/Vivek-3130/Medical_Appointment_No_Shows_Analysis/blob/main/Medical%20Appointment%20No%20Shows%20Analysis.sql) • [Tableau Dashboard](https://github.com/Vivek-3130/Medical_Appointment_No_Shows_Analysis/blob/main/No%20Show%20Appointment%20Dashboard.jpg)
 ---
 
 ### 📈 GitHub Statistics:
