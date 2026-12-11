@@ -99,19 +99,3 @@
 * **Summary:** Missed medical appointments create scheduling inefficiencies, waste clinical capacity, and can delay patient care. This project analyses appointment records to understand which factors are associated with patients not attending their scheduled appointments.The goal is to identify patterns in no-shows, highlight neighbourhoods and appointment characteristics with higher no-show rates, and create a practical patient-level risk tier that can help clinics prioritize reminders and follow-up.
 * **Deliverables:** [Dataset](https://github.com/Vivek-3130/Medical_Appointment_No_Shows_Analysis/blob/main/Medical%20Appointments.csv) • [SQL Queries](https://github.com/Vivek-3130/Medical_Appointment_No_Shows_Analysis/blob/main/Medical%20Appointment%20No%20Shows%20Analysis.sql) • [Tableau Dashboard](https://github.com/Vivek-3130/Medical_Appointment_No_Shows_Analysis/blob/main/No%20Show%20Appointment%20Dashboard.jpg)
 ---
-
-### 📈 GitHub Statistics:
-<div align="center">
-  <p>
-    <img src="https://github-readme-stats.vercel.app/api/top-langs?username=vivek-3130&show_icons=true&locale=en&layout=compact&theme=tokyonight" alt="Top Languages" width="420px"/>
-  </p>
-  <p>
-    <img src="https://github-readme-stats.vercel.app/api?username=vivek-3130&show_icons=true&locale=en&theme=tokyonight" alt="GitHub Stats" />
-  </p>
-  <p>
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=vivek-3130&theme=tokyonight" alt="GitHub Streak" />
-  </p>
-</div>
-
-
-  [![An image of @dankbit's Holopin badges, which is a link to view their full Holopin profile](https://holopin.me/dankbit)](https://holopin.io/@dankbit)
